@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Toàn màn hình - Menu ngữ cảnh video"
+  },
+  "extDesc": {
+    "message": "Thêm một \"Toàn màn hình\" Tùy chọn trong menu ngữ cảnh trên mỗi phần tử video."
+  },
+  "contextMenuTitle": {
+    "message": "Toàn màn hình"
+  }
+}

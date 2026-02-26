@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Tam Ekran - Video Bağlam Menüsü"
+  },
+  "extDesc": {
+    "message": "Ekleme yapar \"Tam Ekran\" her video öğesinin bağlam menüsüne seçenek ekleme."
+  },
+  "contextMenuTitle": {
+    "message": "Tam Ekran"
+  }
+}

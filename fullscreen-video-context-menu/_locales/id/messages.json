@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Layar Penuh - Menu Konteks Video"
+  },
+  "extDesc": {
+    "message": "Menambahkan sebuah \"Layar Penuh\" Opsi pada menu konteks pada setiap elemen video."
+  },
+  "contextMenuTitle": {
+    "message": "Layar Penuh"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Volledig scherm - Contextmenu video"
+  },
+  "extDesc": {
+    "message": "Voegt een \"Volledig scherm\" optie in het contextmenu van elk video-element."
+  },
+  "contextMenuTitle": {
+    "message": "Volledig scherm"
+  }
+}

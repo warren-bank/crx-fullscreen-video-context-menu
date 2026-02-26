@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Visas ekranas - Vaizdo kontekstinis meniu"
+  },
+  "extDesc": {
+    "message": "Prideda \"Visas ekranas\" pasirinkimas kontekstiniame meniu kiekviename vaizdo elemente."
+  },
+  "contextMenuTitle": {
+    "message": "Visas ekranas"
+  }
+}

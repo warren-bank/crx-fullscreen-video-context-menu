@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Tela inteira - Menu de contexto do vídeo"
+  },
+  "extDesc": {
+    "message": "Adiciona um \"Tela inteira\" opção no menu de contexto em cada elemento de vídeo."
+  },
+  "contextMenuTitle": {
+    "message": "Tela inteira"
+  }
+}

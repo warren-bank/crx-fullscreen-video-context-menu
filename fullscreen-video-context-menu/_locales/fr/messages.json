@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Plein écran - Menu contextuel vidéo"
+  },
+  "extDesc": {
+    "message": "Ajoute un \"Plein écran\" option dans le menu contextuel de chaque élément vidéo."
+  },
+  "contextMenuTitle": {
+    "message": "Plein écran"
+  }
+}

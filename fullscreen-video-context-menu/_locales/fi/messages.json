@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Koko näyttö - Videon kontekstivalikko"
+  },
+  "extDesc": {
+    "message": "Lisää \"Koko näyttö\" vaihtoehto jokaisen videoelementin kontekstivalikossa."
+  },
+  "contextMenuTitle": {
+    "message": "Koko näyttö"
+  }
+}

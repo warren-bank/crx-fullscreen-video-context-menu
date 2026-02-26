@@ -1,0 +1,12 @@
+{
+  "name": "@warren-bank/crx-fullscreen-video-context-menu",
+  "private": true,
+  "license": "GPL-2.0",
+  "devDependencies": {
+    "@warren-bank/translate-webextension-strings": "^3.0.3"
+  },
+  "scripts": {
+    "translate": "translate-webextension-strings -s \"deepl\" -i \"en\" -f \"fullscreen-video-context-menu/_locales/en/messages.json\" -m --nr -b \"(?:[\\x22])\"",
+    "translate:debug": "npm run translate -- -o \"en\" --debug"
+  }
+}

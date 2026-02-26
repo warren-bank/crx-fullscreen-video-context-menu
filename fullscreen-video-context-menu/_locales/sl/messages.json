@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Celozaslonski način - Kontekstni meni videa"
+  },
+  "extDesc": {
+    "message": "Dodaja \"Celoten zaslon\" možnost v kontekstnem meniju na vsakem video elementu."
+  },
+  "contextMenuTitle": {
+    "message": "Celoten zaslon"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "全屏 - 视频上下文菜单"
+  },
+  "extDesc": {
+    "message": "添加一个 \"全屏\" 为每个视频元素的上下文菜单添加选项."
+  },
+  "contextMenuTitle": {
+    "message": "全屏"
+  }
+}

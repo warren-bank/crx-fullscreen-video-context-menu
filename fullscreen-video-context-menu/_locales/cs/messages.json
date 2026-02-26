@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Celá obrazovka – Kontextové menu videa"
+  },
+  "extDesc": {
+    "message": "Přidá \"Celá obrazovka\" možnost v kontextovém menu u každého video prvku."
+  },
+  "contextMenuTitle": {
+    "message": "Celá obrazovka"
+  }
+}

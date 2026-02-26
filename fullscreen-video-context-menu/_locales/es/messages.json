@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Pantalla completa - Menú contextual del vídeo"
+  },
+  "extDesc": {
+    "message": "Añade un \"Pantalla completa\" opción en el menú contextual de cada elemento de vídeo."
+  },
+  "contextMenuTitle": {
+    "message": "Pantalla completa"
+  }
+}

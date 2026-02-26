@@ -1,0 +1,6 @@
+https://github.com/google/material-design-icons/raw/4.0.0/android/maps/zoom_out_map/materialicons/black/res/drawable-mdpi/baseline_zoom_out_map_black_18.png		icon_18.png
+https://github.com/google/material-design-icons/raw/4.0.0/android/maps/zoom_out_map/materialicons/black/res/drawable-mdpi/baseline_zoom_out_map_black_24.png		icon_24.png
+https://github.com/google/material-design-icons/raw/4.0.0/android/maps/zoom_out_map/materialicons/black/res/drawable-mdpi/baseline_zoom_out_map_black_36.png		icon_36.png
+https://github.com/google/material-design-icons/raw/4.0.0/android/maps/zoom_out_map/materialicons/black/res/drawable-mdpi/baseline_zoom_out_map_black_48.png		icon_48.png
+https://github.com/google/material-design-icons/raw/4.0.0/android/maps/zoom_out_map/materialicons/black/res/drawable-xhdpi/baseline_zoom_out_map_black_48.png		icon_96.png
+https://github.com/google/material-design-icons/raw/4.0.0/android/maps/zoom_out_map/materialicons/black/res/drawable-xxhdpi/baseline_zoom_out_map_black_48.png	icon_144.png

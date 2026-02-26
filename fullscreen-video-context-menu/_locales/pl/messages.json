@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Pełny ekran — menu kontekstowe wideo"
+  },
+  "extDesc": {
+    "message": "Dodaje \"Pełny ekran\" opcja w menu kontekstowym każdego elementu wideo."
+  },
+  "contextMenuTitle": {
+    "message": "Pełny ekran"
+  }
+}

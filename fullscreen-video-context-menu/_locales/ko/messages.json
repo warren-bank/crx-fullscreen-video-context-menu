@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "전체 화면 - 동영상 컨텍스트 메뉴"
+  },
+  "extDesc": {
+    "message": "추가합니다 \"전체 화면\" 모든 동영상 요소의 컨텍스트 메뉴에 추가되는 옵션."
+  },
+  "contextMenuTitle": {
+    "message": "전체 화면"
+  }
+}

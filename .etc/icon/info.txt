@@ -1,0 +1,3 @@
+https://github.com/google/material-design-icons/tree/4.0.0/png/maps/zoom_out_map
+https://github.com/google/material-design-icons/tree/4.0.0/ios/maps/zoom_out_map
+https://github.com/google/material-design-icons/tree/4.0.0/android/maps/zoom_out_map

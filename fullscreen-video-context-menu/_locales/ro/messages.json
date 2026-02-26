@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Ecran complet - Meniu contextual video"
+  },
+  "extDesc": {
+    "message": "Adaugă un \"Ecran complet\" opțiune în meniul contextual pentru fiecare element video."
+  },
+  "contextMenuTitle": {
+    "message": "Ecran complet"
+  }
+}

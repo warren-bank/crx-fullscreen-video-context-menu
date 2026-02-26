@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Full Screen - Video Context Menu"
+  },
+  "extDesc": {
+    "message": "Adds a \"Full Screen\" option to the context menu on every video element."
+  },
+  "contextMenuTitle": {
+    "message": "Full Screen"
+  }
+}

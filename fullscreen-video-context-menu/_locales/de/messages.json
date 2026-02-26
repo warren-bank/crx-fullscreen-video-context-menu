@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Vollbild - Video-Kontextmenü"
+  },
+  "extDesc": {
+    "message": "Fügt ein \"Vollbild\" Option zum Kontextmenü jedes Videoelements."
+  },
+  "contextMenuTitle": {
+    "message": "Vollbild"
+  }
+}

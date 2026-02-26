@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Fuld skærm - Videokontekstmenu"
+  },
+  "extDesc": {
+    "message": "Tilføjer en \"Fuld skærm\" mulighed i kontekstmenuen på hvert videoelement."
+  },
+  "contextMenuTitle": {
+    "message": "Fuld skærm"
+  }
+}

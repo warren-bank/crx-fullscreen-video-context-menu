@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Full skjerm - Videokontekstmeny"
+  },
+  "extDesc": {
+    "message": "Legger til en \"Full skjerm\" alternativ til kontekstmenyen på hvert videoelement."
+  },
+  "contextMenuTitle": {
+    "message": "Full skjerm"
+  }
+}

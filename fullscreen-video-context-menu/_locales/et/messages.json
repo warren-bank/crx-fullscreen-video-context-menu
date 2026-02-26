@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Täisekraan - Video kontekstimenüü"
+  },
+  "extDesc": {
+    "message": "Lisab \"Täisekraan\" valik kontekstimenüüs iga videoelemendi juures."
+  },
+  "contextMenuTitle": {
+    "message": "Täisekraan"
+  }
+}

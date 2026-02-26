@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Helskärm - Videokontextmeny"
+  },
+  "extDesc": {
+    "message": "Lägger till en \"Helskärm\" alternativ till snabbmenyn på varje videoelement."
+  },
+  "contextMenuTitle": {
+    "message": "Helskärm"
+  }
+}

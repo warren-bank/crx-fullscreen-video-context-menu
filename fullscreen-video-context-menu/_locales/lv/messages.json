@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Pilna ekrāna režīms - Video konteksta izvēlne"
+  },
+  "extDesc": {
+    "message": "Pievieno \"Pilna ekrāna režīms\" opcija konteksta izvēlnē katram video elementam."
+  },
+  "contextMenuTitle": {
+    "message": "Pilna ekrāna režīms"
+  }
+}

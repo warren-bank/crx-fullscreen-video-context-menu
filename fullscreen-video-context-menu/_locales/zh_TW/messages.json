@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "全螢幕 - 影片上下文選單"
+  },
+  "extDesc": {
+    "message": "添加一個 \"全螢幕\" 在每個影片元素的內容選單中新增選項."
+  },
+  "contextMenuTitle": {
+    "message": "全螢幕"
+  }
+}

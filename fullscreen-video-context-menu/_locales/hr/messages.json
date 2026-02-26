@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Cijeli zaslon - kontekstni izbornik videa"
+  },
+  "extDesc": {
+    "message": "Dodaje a \"Cijeli zaslon\" opcija u kontekstnom izborniku na svakom video elementu."
+  },
+  "contextMenuTitle": {
+    "message": "Cijeli zaslon"
+  }
+}

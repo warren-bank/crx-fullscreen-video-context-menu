@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Schermo intero - Menu contestuale video"
+  },
+  "extDesc": {
+    "message": "Aggiunge un \"Schermo intero\" opzione nel menu contestuale di ogni elemento video."
+  },
+  "contextMenuTitle": {
+    "message": "Schermo intero"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Teljes képernyő - Videó helyi menü"
+  },
+  "extDesc": {
+    "message": "Hozzáad egy \"Teljes képernyő\" opció a minden videóelem kontextusmenüjében."
+  },
+  "contextMenuTitle": {
+    "message": "Teljes képernyő"
+  }
+}

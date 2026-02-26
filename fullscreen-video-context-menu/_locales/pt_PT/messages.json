@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Ecrã inteiro - Menu contextual do vídeo"
+  },
+  "extDesc": {
+    "message": "Adiciona um \"Ecrã inteiro\" opção no menu de contexto em cada elemento de vídeo."
+  },
+  "contextMenuTitle": {
+    "message": "Ecrã inteiro"
+  }
+}
