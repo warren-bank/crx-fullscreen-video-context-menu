@@ -1,4 +1,4 @@
-### [Full Screen - Video Context Menu](https://github.com/warren-bank/crx-fullscreen-video-context-menu/tree/manifest_v2/main)
+### [Full Screen - Video Context Menu](https://github.com/warren-bank/crx-fullscreen-video-context-menu/tree/manifest_v3/main)
 
 WebExtension to add a "Full Screen" option to the context menu on every video element.
 

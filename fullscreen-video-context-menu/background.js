@@ -9,10 +9,12 @@ const onClickHandler = (info, tab) => {
   }
 }
 
-chrome.contextMenus.create({
-  id: menuItemId,
-  title: chrome.i18n.getMessage('contextMenuTitle'),
-  contexts: ['video']
+chrome.runtime.onInstalled.addListener(() => {
+  chrome.contextMenus.create({
+    id: menuItemId,
+    title: chrome.i18n.getMessage('contextMenuTitle'),
+    contexts: ['video']
+  })
 })
 
 chrome.contextMenus.onClicked.addListener(onClickHandler)

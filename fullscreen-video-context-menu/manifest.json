@@ -1,12 +1,12 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "version": "1.0.0",
   "default_locale": "en",
   "name": "__MSG_extName__",
   "description": "__MSG_extDesc__",
   "permissions": ["contextMenus"],
   "background": {
-    "scripts": ["background.js"]
+    "service_worker": "background.js"
   },
   "content_scripts": [
     {
@@ -23,7 +23,7 @@
     "96":  "icon/icon_96.png",
     "128": "icon/icon_128.png"
   },
-  "page_action": {
+  "action": {
     "default_icon": {
       "16":  "icon/icon_16.png",
       "24":  "icon/icon_24.png",
